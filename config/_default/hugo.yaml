@@ -1,5 +1,5 @@
 baseURL: 'https://onthenubs.com/'
-languageCode: 'es'
+locale: 'es'
 title: 'On The Nubs'
 theme: ['PaperMod']
 

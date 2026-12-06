@@ -9,7 +9,7 @@
   {{- partial "breadcrumbs.html" . }}
   {{- if (and (eq .Kind `term`) (eq .Parent.Title `Colaboradores`)) }} {{/* Colaboradores header */}}
   {{- $slug := replace .Path "/colaboradores/" "" }}
-  {{- $colaborador := (index .Site.Data.colaboradores $slug) }}
+  {{- $colaborador := (index hugo.Data.colaboradores $slug) }}
   <div class="colaborador-header">
     <h1 style="view-transition-name: {{ $slug }}-title;">
       {{ with $colaborador.name }}{{ . }}{{ else }}{{ .Title }}{{ end }}

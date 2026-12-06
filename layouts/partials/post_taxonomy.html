@@ -15,7 +15,7 @@
 {{- with ( .GetTerms "colaboradores" ) }}
 <ul class="post-tags tags-colaboradores">
   {{- range ( . ) }} {{- $slug := replace .Path "/colaboradores/" "" }} {{-
-  $colaborador := (index .Site.Data.colaboradores $slug) }} {{- $title :=
+  $colaborador := (index hugo.Data.colaboradores $slug) }} {{- $title :=
   (default .LinkTitle $colaborador.name) }}
   <li>
     <a href="{{ .Permalink }}">

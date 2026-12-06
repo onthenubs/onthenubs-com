@@ -24,7 +24,7 @@
     {{-   $name := $taxonomy.Name }}
     {{-   $page := site.GetPage (printf "/%s/%s" $type $name) }}
     {{-   $slug := replace $page.Path "/colaboradores/" "" }}
-    {{-   $colaborador := (index $.Site.Data.colaboradores $slug) }}
+    {{-   $colaborador := (index hugo.Data.colaboradores $slug) }}
     {{-   with (eq $colaborador.role "Fundadores") }}
     {{-     $fundadores = append (dict "slug" $slug "data" $colaborador "page" $page "taxonomy" $taxonomy ) $fundadores }}
     {{-   end }}
